@@ -24,7 +24,18 @@ main{margin-left:230px;padding:32px;max-width:1280px}
 small,.c p{color:var(--mut)}.c b.n{display:block;font:700 1.6rem Sora,sans-serif}
 .chips button{border:1px solid var(--line);background:var(--s);color:var(--ink);border-radius:99px;padding:8px 16px;margin:0 6px 14px 0;font:600 .95rem Figtree,sans-serif;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.app{text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s}.app:hover{border-color:var(--acc)}
+.stack-intro{max-width:70ch;margin:-4px 0 20px;color:var(--mut)}
+.stack-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
+.stack-card{min-width:0;padding:22px}
+.stack-card-head{display:flex;align-items:center;gap:12px;width:100%;margin-bottom:18px}
+.stack-index{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:13px;background:#3d46d81a;color:var(--acc);font:700 .82rem Sora,sans-serif}
+.stack-card-head h3{font-size:1.05rem}.stack-card-head p{margin-top:3px;color:var(--mut);font-size:.86rem}
+.stack-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;width:100%}
+.stack-tech{display:flex;min-width:0;min-height:92px;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px 5px;border:1px solid var(--line);border-radius:14px;background:var(--bg);text-align:center;transition:transform .18s,border-color .18s,background .18s}
+.stack-tech:hover{transform:translateY(-2px);border-color:var(--acc);background:var(--s)}
+.stack-tech img{display:block;width:38px;height:38px;object-fit:contain}
+.stack-tech span{max-width:100%;overflow-wrap:anywhere;color:var(--ink);font-size:.72rem;font-weight:600;line-height:1.2}
+@media(max-width:420px){.stack-card{padding:16px}.stack-logos{grid-template-columns:repeat(3,minmax(0,1fr))}.stack-tech{min-height:86px}}.app{text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s}.app:hover{border-color:var(--acc)}
 .ic{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:var(--c);color:#fff;font:700 1.1rem Sora,sans-serif;margin-bottom:14px}
 dialog{margin:auto;width:min(520px,92vw);border:0;border-radius:22px;padding:28px;background:var(--s);color:var(--ink)}dialog::backdrop{background:#0009}dialog p{margin:12px 0 20px;color:var(--mut)}
 @media(max-width:800px){
@@ -107,7 +118,18 @@ main{padding:calc(76px + env(safe-area-inset-top)) 16px 24px}}
 
 <section class="v" id="historique"><h2>Historique</h2><div class="g"><div class="c"><h3>CivilEstimator</h3><ul class="t"><li><b>13 oct. 2026</b><br>Première version publique.</li><li><b>12 nov. 2026</b><br>Fondations, dalles, toitures et PDF.</li><li><b>24 déc. 2026</b><br>Export Excel et TVA par poste.</li><li><b>29 déc. 2026</b><br>Moteur 3.2.1 et panneau d’alertes.</li></ul><a class="btn o" href="https://github.com/eudes225-01/civilestimateurF/commits/main">Voir l’historique</a></div><div class="c"><h3>Arkivio</h3><ul class="t"><li><b>21 nov. 2026</b><br>Première version publiée.</li><li><b>27 nov. 2026</b><br>Plans libres et rendu PDF.</li></ul><a class="btn o" href="https://github.com/eudes225-01/arkivio/commits/main">Voir l’historique</a></div><div class="c"><h3>AMP-BTP</h3><ul class="t"><li><b>13 juin 2026</b><br>Premières versions de l’avant-métré.</li></ul><a class="btn o" href="https://github.com/eudes225-01/AMP-BTP/commits/main">Voir l’historique</a></div><div class="c"><h3>Commerce et jeux</h3><ul class="t"><li><b>17 juin 2026</b><br>CURSUS 2D.</li><li><b>17 oct. 2026</b><br>U Vibs et FESTY GC.</li><li><b>21 déc. 2026</b><br>Mise à jour de Bornes du Bénin.</li></ul><a class="btn o" href="https://github.com/eudes225-01/U-vibs/commits/main">Voir l’historique</a></div></div></section>
 
-<section class="v" id="stack"><h2>Stack</h2><div class="g"><div class="c"><h3>Front-end</h3><p>HTML5, CSS3, JavaScript, React, responsive</p></div><div class="c"><h3>Back-end</h3><p>Node.js, PHP, Laravel, Python, API REST</p></div><div class="c"><h3>Données</h3><p>MySQL, Supabase, modélisation, formulaires et emails</p></div><div class="c"><h3>Mise en ligne</h3><p>Vercel, Docker, Git et GitHub, nom de domaine</p></div><div class="c"><h3>BIM et modélisation</h3><p>Archicad, AutoCAD, SketchUp, plans 2D/3D</p></div></div></section>
+<section class="v" id="stack"><h2>Stack technique</h2><p class="stack-intro">Les outils que j’utilise pour concevoir, développer et mettre en ligne des projets web et BIM.</p><div class="stack-grid">
+<div class="c stack-card"><div class="stack-card-head"><span class="stack-index">01</span><div><h3>Front-end</h3><p>Interfaces web et responsive</p></div></div><div class="stack-logos">
+<div class="stack-tech"><img src="./stack-html5.svg" alt="" loading="lazy"><span>HTML5</span></div><div class="stack-tech"><img src="./stack-css3.svg" alt="" loading="lazy"><span>CSS3</span></div><div class="stack-tech"><img src="./stack-javascript.svg" alt="" loading="lazy"><span>JavaScript</span></div><div class="stack-tech"><img src="./stack-react.svg" alt="" loading="lazy"><span>React</span></div></div></div>
+<div class="c stack-card"><div class="stack-card-head"><span class="stack-index">02</span><div><h3>Back-end</h3><p>Serveur, framework et scripts</p></div></div><div class="stack-logos">
+<div class="stack-tech"><img src="./stack-nodejs.svg" alt="" loading="lazy"><span>Node.js</span></div><div class="stack-tech"><img src="./stack-php.svg" alt="" loading="lazy"><span>PHP</span></div><div class="stack-tech"><img src="./stack-laravel.svg" alt="" loading="lazy"><span>Laravel</span></div><div class="stack-tech"><img src="./stack-python.svg" alt="" loading="lazy"><span>Python</span></div></div></div>
+<div class="c stack-card"><div class="stack-card-head"><span class="stack-index">03</span><div><h3>Données</h3><p>Base de données et services</p></div></div><div class="stack-logos">
+<div class="stack-tech"><img src="./stack-mysql.svg" alt="" loading="lazy"><span>MySQL</span></div><div class="stack-tech"><img src="./stack-supabase.svg" alt="" loading="lazy"><span>Supabase</span></div></div></div>
+<div class="c stack-card"><div class="stack-card-head"><span class="stack-index">04</span><div><h3>DevOps & mise en ligne</h3><p>Conteneurs, versioning et déploiement</p></div></div><div class="stack-logos">
+<div class="stack-tech"><img src="./stack-docker.svg" alt="" loading="lazy"><span>Docker</span></div><div class="stack-tech"><img src="./stack-vercel.svg" alt="" loading="lazy"><span>Vercel</span></div><div class="stack-tech"><img src="./stack-git.svg" alt="" loading="lazy"><span>Git</span></div><div class="stack-tech"><img src="./stack-github.svg" alt="" loading="lazy"><span>GitHub</span></div></div></div>
+<div class="c stack-card"><div class="stack-card-head"><span class="stack-index">05</span><div><h3>BIM & modélisation</h3><p>Plans et conception 2D/3D</p></div></div><div class="stack-logos">
+<div class="stack-tech"><img src="./stack-archicad.svg" alt="" loading="lazy"><span>Archicad</span></div><div class="stack-tech"><img src="./stack-autocad.svg" alt="" loading="lazy"><span>AutoCAD</span></div><div class="stack-tech"><img src="./stack-sketchup.svg" alt="" loading="lazy"><span>SketchUp</span></div></div></div>
+</div></section>
 
 <section class="v" id="contact"><h2>Contact</h2><div class="contact-shell">
 <aside class="c contact-intro"><span class="contact-kicker">Parlons de ton projet</span><h3>Une idée à bâtir ensemble&nbsp;?</h3><p>Décris ton besoin, même simplement. Je te répondrai pour qu’on voie comment le concrétiser.</p><div class="contact-links">
