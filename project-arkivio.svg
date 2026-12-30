@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Arkivio — BTP">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11182f"/><stop offset="1" stop-color="#9b8cff" stop-opacity=".48"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".1"/><stop offset="1" stop-color="#ffffff" stop-opacity=".025"/></linearGradient></defs>
+<rect width="960" height="540" fill="url(#bg)"/><circle cx="835" cy="87" r="185" fill="#f2b8ff" opacity=".10"/><circle cx="82" cy="485" r="180" fill="#9b8cff" opacity=".12"/>
+<path d="M0 420 185 282l108 89 155-126 196 152 119-83 197 126v100H0z" fill="#081023" opacity=".22"/><rect x="44" y="42" width="872" height="456" rx="28" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".15"/>
+<g fill="#ffffff" font-family="Arial,Helvetica,sans-serif"><text x="86" y="120" font-size="19" letter-spacing="4" fill="#f2b8ff">BTP / PORTFOLIO</text><text x="84" y="234" font-size="57" font-weight="700">Arkivio</text><text x="88" y="282" font-size="21" fill="#dce4f5">Conception assistée  •  Plans exportables</text><text x="88" y="438" font-size="16" letter-spacing="3" fill="#aab6ce">JEAN-EUDES DOSSOU AVOCEGAMOU</text></g>
+<g transform="translate(610 120)" fill="none" stroke="#f2b8ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".95"><path d="M28 112 128 38l100 74v134H28z M28 112h200 M128 38v208 M56 138h52v42H56z M148 138h52v42h-52z M74 202h108"/><path d="m228 62 30-20 30 20-30 20z M258 82v48"/></g>
+<path d="M87 320h300" stroke="#f2b8ff" stroke-width="3" opacity=".65"/><circle cx="390" cy="320" r="4" fill="#f2b8ff"/>
+</svg>

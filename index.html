@@ -35,7 +35,17 @@ small,.c p{color:var(--mut)}.c b.n{display:block;font:700 1.6rem Sora,sans-serif
 .stack-tech:hover{transform:translateY(-2px);border-color:var(--acc);background:var(--s)}
 .stack-tech img{display:block;width:38px;height:38px;object-fit:contain}
 .stack-tech span{max-width:100%;overflow-wrap:anywhere;color:var(--ink);font-size:.72rem;font-weight:600;line-height:1.2}
-@media(max-width:420px){.stack-card{padding:16px}.stack-logos{grid-template-columns:repeat(3,minmax(0,1fr))}.stack-tech{min-height:86px}}.app{text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s}.app:hover{border-color:var(--acc)}
+@media(max-width:420px){.stack-card{padding:16px}.stack-logos{grid-template-columns:repeat(3,minmax(0,1fr))}.stack-tech{min-height:86px}}.project-card{padding:0;overflow:hidden;gap:0;border-radius:18px;transition:transform .2s,border-color .2s}
+.project-card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.project-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#10182e}
+.project-body{display:flex;width:100%;height:100%;flex-direction:column;align-items:flex-start;gap:10px;padding:18px}
+.project-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.project-category,.project-live{display:inline-flex;align-items:center;min-height:24px;padding:3px 9px;border-radius:99px;background:#3d46d815;color:var(--acc);font-size:.72rem;font-weight:700;letter-spacing:.02em}
+.project-live{background:#16834e16;color:#16834e}
+.project-description{color:var(--mut);font-size:.91rem;line-height:1.5}
+.project-action{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-top:auto;padding-top:12px;color:var(--acc);font-size:.9rem;font-weight:700}
+.project-action span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--on);transition:transform .18s}
+.project-action:hover span{transform:translate(2px,-2px)}.app{text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s}.app:hover{border-color:var(--acc)}
 .ic{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:var(--c);color:#fff;font:700 1.1rem Sora,sans-serif;margin-bottom:14px}
 dialog{margin:auto;width:min(520px,92vw);border:0;border-radius:22px;padding:28px;background:var(--s);color:var(--ink)}dialog::backdrop{background:#0009}dialog p{margin:12px 0 20px;color:var(--mut)}
 @media(max-width:800px){
@@ -58,7 +68,7 @@ main{margin-right:auto;margin-left:max(230px,calc((100% - 1100px)/2 + 115px));ma
 @media(max-width:800px){main{margin:0;max-width:none}nav{display:grid;grid-template-columns:repeat(6,1fr);text-align:center}nav>a{font-size:clamp(.62rem,2.9vw,.8rem);padding:9px 0}
 .hero{flex-direction:column-reverse;justify-content:flex-end;gap:36px;min-height:0}.hero img{width:150px}.hero svg{height:48%;top:0;right:-4%}.hero .btn{display:block;text-align:center}.hero>div{width:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media(max-width:800px){#list{grid-template-columns:1fr 1fr;gap:10px}#list .c{padding:14px}}
+@media(max-width:800px){#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#list .project-body{padding:14px}}
 .hero .bat{position:absolute;z-index:-1;inset:0 0 0 auto;width:65%;height:100%;aspect-ratio:auto;border-radius:0;box-shadow:none;object-fit:cover;opacity:.45;-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%)}
 .hero .bat+svg{display:none}
 @media(max-width:800px){.hero .bat{inset:0 0 auto 0;width:100%;height:55%;-webkit-mask-image:linear-gradient(#000 50%,transparent);mask-image:linear-gradient(#000 50%,transparent)}}
@@ -116,7 +126,7 @@ main{padding:calc(76px + env(safe-area-inset-top)) 16px 24px}}
 <div class="c"><h3>Compétences</h3><p>JavaScript, React, Node.js, PHP, Laravel, Python, MySQL, Supabase, Docker</p></div>
 <div class="c"><h3>Langues</h3><p>Français et fon : avancé<br>Anglais : intermédiaire</p></div></div><br><a class="btn" href="./CV-Eudes-Developpeur-Web.pdf" download>Télécharger mon CV</a></section>
 
-<section class="v" id="historique"><h2>Historique</h2><div class="g"><div class="c"><h3>CivilEstimator</h3><ul class="t"><li><b>13 oct. 2026</b><br>Première version publique.</li><li><b>12 nov. 2026</b><br>Fondations, dalles, toitures et PDF.</li><li><b>24 déc. 2026</b><br>Export Excel et TVA par poste.</li><li><b>29 déc. 2026</b><br>Moteur 3.2.1 et panneau d’alertes.</li></ul><a class="btn o" href="https://github.com/eudes225-01/civilestimateurF/commits/main">Voir l’historique</a></div><div class="c"><h3>Arkivio</h3><ul class="t"><li><b>21 nov. 2026</b><br>Première version publiée.</li><li><b>27 nov. 2026</b><br>Plans libres et rendu PDF.</li></ul><a class="btn o" href="https://github.com/eudes225-01/arkivio/commits/main">Voir l’historique</a></div><div class="c"><h3>AMP-BTP</h3><ul class="t"><li><b>13 juin 2026</b><br>Premières versions de l’avant-métré.</li></ul><a class="btn o" href="https://github.com/eudes225-01/AMP-BTP/commits/main">Voir l’historique</a></div><div class="c"><h3>Commerce et jeux</h3><ul class="t"><li><b>17 juin 2026</b><br>CURSUS 2D.</li><li><b>17 oct. 2026</b><br>U Vibs et FESTY GC.</li><li><b>21 déc. 2026</b><br>Mise à jour de Bornes du Bénin.</li></ul><a class="btn o" href="https://github.com/eudes225-01/U-vibs/commits/main">Voir l’historique</a></div></div></section>
+<section class="v" id="historique"><h2>Historique</h2><div class="g"><div class="c"><h3>CivilEstimator</h3><ul class="t"><li><b>13 oct. 2026</b><br>Première version publique.</li><li><b>12 nov. 2026</b><br>Fondations, dalles, toitures et PDF.</li><li><b>24 déc. 2026</b><br>Export Excel et TVA par poste.</li><li><b>29 déc. 2026</b><br>Moteur 3.2.1 et panneau d’alertes.</li></ul></div><div class="c"><h3>Arkivio</h3><ul class="t"><li><b>21 nov. 2026</b><br>Première version publiée.</li><li><b>27 nov. 2026</b><br>Plans libres et rendu PDF.</li></ul></div><div class="c"><h3>AMP-BTP</h3><ul class="t"><li><b>13 juin 2026</b><br>Premières versions de l’avant-métré.</li></ul></div><div class="c"><h3>Commerce et jeux</h3><ul class="t"><li><b>17 juin 2026</b><br>CURSUS 2D.</li><li><b>17 oct. 2026</b><br>U Vibs et FESTY GC.</li><li><b>21 déc. 2026</b><br>Mise à jour de Bornes du Bénin.</li></ul></div></div></section>
 
 <section class="v" id="stack"><h2>Stack technique</h2><p class="stack-intro">Les outils que j’utilise pour concevoir, développer et mettre en ligne des projets web et BIM.</p><div class="stack-grid">
 <div class="c stack-card"><div class="stack-card-head"><span class="stack-index">01</span><div><h3>Front-end</h3><p>Interfaces web et responsive</p></div></div><div class="stack-logos">
@@ -144,27 +154,27 @@ main{padding:calc(76px + env(safe-area-inset-top)) 16px 24px}}
 <div class="field full"><label for="contact-message">Ton message *</label><textarea id="contact-message" name="message" placeholder="Parle-moi de ton idée, du besoin ou de la collaboration…" required></textarea></div></div>
 <div class="form-submit-row"><button class="btn form-submit" type="submit"><span>Envoyer mon message</span><span aria-hidden="true">→</span></button></div><p id="contact-status" class="form-status" role="status" aria-live="polite">Le formulaire est prêt pour sa clé Web3Forms.</p></form></div></div></section>
 </main>
-<dialog id="d"></dialog>
+
 <script>
-const G='https://github.com/eudes225-01/',K={BTP:'#3d46d8',Commerce:'#b4530f',Web:'#0f766e',Jeux:'#a2297a'};
+const K={BTP:'#3d46d8',Commerce:'#b4530f',Web:'#0f766e',Jeux:'#a2297a'};
 const P=[
-['CivilEstimator','BTP','Métré et devis : quantités, DQE, BPU, sous-détails de prix, export PDF, 48 tests automatisés.','https://civilestimator-archinova.store','civilestimateurF','https://raw.githubusercontent.com/eudes225-01/civilestimateurF/main/public/og-image.png'],
-['Arkivio','BTP','Assistant de conception qui transforme les besoins en plans exportables.','','arkivio','https://raw.githubusercontent.com/eudes225-01/arkivio/main/arkivio-backend/public/logo/arkivio-mark-512.png'],
-['AMP-BTP','BTP','Avant-métré assisté : analyse de plan, quantités, prix et documents de devis.','','amp-1','https://raw.githubusercontent.com/eudes225-01/archinova/main/public/brand/plans-en-cours-de-tracage.png'],
-['BâtiProche','BTP','Prototype de suivi de chantier : visites et rapports.','','batiproche','https://raw.githubusercontent.com/eudes225-01/archinova/main/public/media/projets-supervision-chantier.png'],
-['FESTY GC','Commerce','Billetterie étudiante : paiement, ticket avec code et envoi par email.','https://festy-gc.vercel.app','festy-gc',''],
-['U Vibs','Commerce','Boutique de vêtements : catalogue, panier et commande par WhatsApp.','https://u-vibs.vercel.app/','u-vibs',''],
-['AgroPlus','Commerce','Vitrine de produits agricoles avec catégories et promotions.','','agroplus','https://raw.githubusercontent.com/eudes225-01/agroplus/main/hero-bg.jpg'],
-['Creative Code','Web','Site de l’agence : services et inscription aux formations.','https://creativecode-00.github.io/sit/','https://github.com/creativecode-00/sit',''],
-['ArchiNova','Web','Site de présentation des outils et services de l’équipe.','','archinova','https://raw.githubusercontent.com/eudes225-01/archinova/main/public/brand/conception-architecturale.png'],
-['Ets Houenoussou','Web','Vitrine de jus artisanaux et de produits.','','est-houenoussou','https://raw.githubusercontent.com/eudes225-01/est-houenoussou/main/hero-bg.webp'],
-['CURSUS 2D','Jeux','Jeu d’aventure sur un campus, avec cours et quiz.','','cursus-univ',''],
-['Bornes du Bénin','Jeux','Quiz interactif pour découvrir les 77 communes.','','bornes-du-benin','']];
+['CivilEstimator','BTP','Application de métré et de devis : quantités, DQE/BPU, sous-détails de prix en FCFA, exports PDF et Excel.','https://civilestimator-archinova.store','./project-civilestimator.svg'],
+['Arkivio','BTP','Assistant de conception qui transforme un brief en plans de bâtiment exportables en PDF, SVG et IFC.','','./project-arkivio.svg'],
+['AMP-BTP','BTP','Analyse de plans JPG/PNG, recommandation de fondation selon la ville, DQE, BPU et sous-détails de prix.','https://amp-1-snowy.vercel.app','./project-amp-btp.svg'],
+['BâtiProche','BTP','Outil de suivi de chantier pour organiser les visites et les comptes rendus de terrain.','https://batiproche.vercel.app','./project-batiproche.svg'],
+['FESTY GC','Commerce','Billetterie en ligne : inscription à un événement, paiement et ticket numérique.','https://festy-gc.vercel.app','./project-festy-gc.svg'],
+['U Vibs','Commerce','Boutique de vêtements professionnels : catalogue, choix des articles et commande via WhatsApp.','https://u-vibs.vercel.app/','./project-u-vibs.svg'],
+['AgroPlus','Commerce','Vitrine et catalogue de produits agricoles avec catégories et promotions.','https://agroplus-sigma.vercel.app','./project-agroplus.svg'],
+['Creative Code','Web','Agence web : création de sites et services numériques, avec inscriptions aux formations.','https://creativecode-00.github.io/sit/','./project-creative-code.svg'],
+['ArchiNova','Web','Écosystème de conception architecturale et d’outils numériques pour les projets de construction.','','./project-archinova.svg'],
+['Ets Houenoussou','Web','Site vitrine autour des jus artisanaux et des produits de l’entreprise.','','./project-houenoussou.svg'],
+['CURSUS 2D','Jeux','Aventure 2D sur un campus : quatre filières, cours, examens, événements et quiz.','','./project-cursus.svg'],
+['Bornes du Bénin','Jeux','Quiz interactif pour découvrir les 77 communes du Bénin.','https://bornes-du-benin.vercel.app','./project-bornes.svg']];
 const $=s=>document.querySelector(s);
-function show(c){$('#list').innerHTML=P.map((p,i)=>c&&c!=='Tous'&&p[1]!==c?'':`<button class="c app" data-i="${i}">${p[5]?`<img class="app-photo" src="${p[5]}" alt="Aperçu de ${p[0]}" loading="lazy" onerror="this.remove()">`:''}<span class="app-info"><span class="ic" style="--c:${K[p[1]]}">${p[0].slice(0,2)}</span><span><h3>${p[0]}</h3><small>${p[1]}${p[3]?', en ligne':''}</small></span></span></button>`).join('');
+function show(c){$('#list').innerHTML=P.map((p,i)=>c&&c!=='Tous'&&p[1]!==c?'':`<article class="c project-card"><img class="project-image" src="${p[4]}" alt="Illustration du projet ${p[0]}" loading="lazy"><div class="project-body"><div class="project-meta"><span class="project-category">${p[1]}</span>${p[3]?'<span class="project-live">Démo en ligne</span>':''}</div><h3>${p[0]}</h3><p class="project-description">${p[2]}</p>${p[3]?`<a class="project-action" href="${p[3]}" target="_blank" rel="noopener noreferrer">Découvrir l’application <span aria-hidden="true">↗</span></a>`:''}</div></article>`).join('');
 $('#f').innerHTML=['Tous',...Object.keys(K)].map(k=>`<button aria-pressed="${k===(c||'Tous')}">${k}</button>`).join('')}
 $('#f').onclick=e=>e.target.matches('button')&&show(e.target.textContent);
-$('#list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const [n,,t,u,r]=P[b.dataset.i];const repo=r&&r.startsWith('http')?r:G+r;$('#d').innerHTML=`<h2>${n}</h2><p>${t}</p>${u?`<a class="btn" href="${u}" target="_blank" rel="noopener noreferrer">Ouvrir l’application</a>`:''}${r?`<a class="btn o" href="${repo}" target="_blank" rel="noopener noreferrer">Code source</a><a class="btn o" href="${repo}/commits" target="_blank" rel="noopener noreferrer">Historique de développement</a>`:''}<form method="dialog"><button class="btn o">Fermer</button></form>`;$('#d').showModal()};
+
 const page=new URLSearchParams(location.search).get('page')||'home',ids={home:'accueil',profile:'profil',projects:'projets',history:'historique',skills:'stack',contact:'contact'},id=ids[page]||'accueil';
 document.getElementById(id).classList.add('on');
 document.querySelector(`nav>a[href="?page=${ids[page]?page:'home'}"]`).setAttribute('aria-current','page');
