@@ -37,7 +37,7 @@ small,.c p{color:var(--mut)}.c b.n{display:block;font:700 1.6rem Sora,sans-serif
 .stack-tech span{max-width:100%;overflow-wrap:anywhere;color:var(--ink);font-size:.72rem;font-weight:600;line-height:1.2}
 @media(max-width:420px){.stack-card{padding:16px}.stack-logos{grid-template-columns:repeat(3,minmax(0,1fr))}.stack-tech{min-height:86px}}.project-card{padding:0;overflow:hidden;gap:0;border-radius:18px;transition:transform .2s,border-color .2s}
 .project-card:hover{transform:translateY(-3px);border-color:var(--acc)}
-.project-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#10182e}.project-image[src*="project-arkivio.png"]{object-fit:contain;padding:18px;background:#10182e}
+.project-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#10182e}.project-screen{object-fit:contain;background:#0c1022}.project-image[src*="project-arkivio.png"]{object-fit:contain;padding:18px;background:#10182e}
 .project-body{display:flex;width:100%;height:100%;flex-direction:column;align-items:flex-start;gap:10px;padding:18px}
 .project-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .project-category,.project-live{display:inline-flex;align-items:center;min-height:24px;padding:3px 9px;border-radius:99px;background:#3d46d815;color:var(--acc);font-size:.72rem;font-weight:700;letter-spacing:.02em}
@@ -174,18 +174,18 @@ const K={BTP:'#3d46d8',Commerce:'#b4530f',Web:'#0f766e',Jeux:'#a2297a'};
 const P=[
 ['CivilEstimator','BTP','Application de métré et de devis : quantités, DQE/BPU, sous-détails de prix en FCFA, exports PDF et Excel.','https://civilestimator-archinova.store','./project-civilestimator.png'],
 ['Arkivio','BTP','Assistant de conception qui transforme un brief en plans de bâtiment exportables en PDF, SVG et IFC.','','./project-arkivio.png'],
-['AMP-BTP','BTP','Analyse de plans JPG/PNG, recommandation de fondation selon la ville, DQE, BPU et sous-détails de prix.','https://amp-1-snowy.vercel.app','./project-amp-btp.svg'],
-['BâtiProche','BTP','Outil de suivi de chantier pour organiser les visites et les comptes rendus de terrain.','https://batiproche.vercel.app','./project-batiproche.svg'],
-['FESTY GC','Commerce','Billetterie en ligne : inscription à un événement, paiement et ticket numérique.','https://festy-gc.vercel.app','./project-festy-gc.svg'],
-['U Vibs','Commerce','Boutique de vêtements professionnels : catalogue, choix des articles et commande via WhatsApp.','https://u-vibs.vercel.app/','./project-u-vibs.svg'],
+['AMP-BTP','BTP','Analyse de plans JPG/PNG, recommandation de fondation selon la ville, DQE, BPU et sous-détails de prix.','https://amp-1-snowy.vercel.app','./project-shot-amp-btp.png'],
+['BâtiProche','BTP','Outil de suivi de chantier pour organiser les visites et les comptes rendus de terrain.','https://batiproche.vercel.app','./project-shot-batiproche.png'],
+['FESTY GC','Commerce','Billetterie en ligne : inscription à un événement, paiement et ticket numérique.','https://festy-gc.vercel.app','./project-shot-festy-gc.png'],
+['U Vibs','Commerce','Boutique de vêtements professionnels : catalogue, choix des articles et commande via WhatsApp.','https://u-vibs.vercel.app/','./project-shot-u-vibs.png'],
 ['AgroPlus','Commerce','Vitrine et catalogue de produits agricoles avec catégories et promotions.','https://agroplus-sigma.vercel.app','./candidate-agro-farmer.jpg'],
 ['Creative Code','Web','Agence web : création de sites et services numériques, avec inscriptions aux formations.','https://creativecode-00.github.io/sit/','./project-creative-code.jpeg'],
 ['ArchiNova','Web','Écosystème de conception architecturale et d’outils numériques pour les projets de construction.','https://archinova-mu.vercel.app/','./candidate-archinova-bim.png'],
 ['Ets Houenoussou','Web','Site vitrine autour des jus artisanaux et des produits de l’entreprise.','https://eudes225-01.github.io/est-houenoussou/','./project-houenoussou.webp'],
-['CURSUS 2D','Jeux','Aventure 2D sur un campus : quatre filières, cours, examens, événements et quiz.','https://eudes225-01.github.io/cursus-univ/','./project-cursus.svg'],
-['Bornes du Bénin','Jeux','Quiz interactif pour découvrir les 77 communes du Bénin.','https://bornes-du-benin.vercel.app','./project-bornes.svg']];
+['CURSUS 2D','Jeux','Aventure 2D sur un campus : quatre filières, cours, examens, événements et quiz.','https://eudes225-01.github.io/cursus-univ/','./project-shot-cursus.png'],
+['Bornes du Bénin','Jeux','Quiz interactif pour découvrir les 77 communes du Bénin.','https://bornes-du-benin.vercel.app','./project-shot-bornes.png']];
 const $=s=>document.querySelector(s);
-function show(c){$('#list').innerHTML=P.map((p,i)=>c&&c!=='Tous'&&p[1]!==c?'':`<article class="c project-card"><img class="project-image" src="${p[4]}" alt="Visuel du projet ${p[0]}" loading="lazy"><div class="project-body"><div class="project-meta"><span class="project-category">${p[1]}</span>${p[3]?'<span class="project-live">Démo en ligne</span>':''}</div><h3>${p[0]}</h3><p class="project-description">${p[2]}</p>${p[3]?`<a class="project-action" href="${p[3]}" target="_blank" rel="noopener noreferrer">Découvrir l’application <span aria-hidden="true">↗</span></a>`:''}</div></article>`).join('');
+function show(c){$('#list').innerHTML=P.map((p,i)=>c&&c!=='Tous'&&p[1]!==c?'':`<article class="c project-card"><img class="project-image${p[4].includes('-shot-')?' project-screen':''}" src="${p[4]}" alt="Visuel du projet ${p[0]}" loading="lazy"><div class="project-body"><div class="project-meta"><span class="project-category">${p[1]}</span>${p[3]?'<span class="project-live">Démo en ligne</span>':''}</div><h3>${p[0]}</h3><p class="project-description">${p[2]}</p>${p[3]?`<a class="project-action" href="${p[3]}" target="_blank" rel="noopener noreferrer">Découvrir l’application <span aria-hidden="true">↗</span></a>`:''}</div></article>`).join('');
 $('#f').innerHTML=['Tous',...Object.keys(K)].map(k=>`<button aria-pressed="${k===(c||'Tous')}">${k}</button>`).join('')}
 $('#f').onclick=e=>e.target.matches('button')&&show(e.target.textContent);
 
